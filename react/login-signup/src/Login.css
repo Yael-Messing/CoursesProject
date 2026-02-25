@@ -1,0 +1,132 @@
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  /* overflow: hidden ; */
+}
+
+  h1 {
+    position: relative;
+    top: 0;
+    z-index: 10;
+  }
+  .promo-image {
+    position: absolute; /* מוודא שהתמונה תתפרס על כל הדף */
+    top: 0%;
+    left: 0;
+    height: 100%; /* מוודא שהתמונה מכסה את כל גובה הדף */
+    width: 100%;  /* מוודא שהתמונה מכסה את כל רוחב הדף */
+    position: fixed; /* שומר שהתמונה תישאר במקום גם כאשר דפים אחרים נגללים */
+    object-fit: cover; /* שומר על פרופורציות התמונה */
+  }
+  
+  /* עיצוב התמונה במסכים קטנים */
+  @media (max-width: 900px) {
+    .promo-image {
+      width: 100%; 
+      max-width: 100%; 
+      margin-bottom: 100px; 
+    }
+  }
+
+  .btn-orange {
+    background-color: hsl(187, 87%, 69%) !important;
+    color: white !important;
+  }
+  
+  .btn-orange:hover {
+    background-color: hsl(187, 87%, 69%) !important;
+  }
+  
+  .login-card-container {
+    position: relative;
+    left: 30%;
+  }
+  
+  .login-card {
+    position: absolute;
+    right: 0;
+    /* left: 30%; */
+  }
+  .home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .home-buttons {
+    margin-bottom: 20px; /* מרווח מתחת לכפתורים */
+}
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  position: relative; /* מוודא שהתמונה לא מכסה את התוכן */
+}
+
+.text-container {
+  margin-bottom: 20px;
+  z-index: 1; /* מבטיח שהתוכן לא יכוסה על ידי התמונה */
+}
+
+.home-buttons {
+  margin-bottom: 20px;
+}
+
+.home-container {
+  position: relative;
+  height: 100vh; /* כיסוי כל גובה הדף */
+  margin: 0;
+  padding: 0;
+}
+
+.text-container {
+  position: absolute;
+  top: 50%;
+  right: 3%; /* שורה זו מביאה את הטקסט והכפתור ימינה */
+  transform: translateY(-50%);
+}
+
+.text-container h1 {
+  margin: 0; /* נקה את המרווחים סביב ה-h1 */
+}
+
+.home-buttons {
+  margin-top: 10px; 
+}
+
+.title-and-button {
+  /* display: flex; */
+  flex-direction: column; /* תצוגה בעמודה כדי למקם את הכותרת והכפתור אחד מתחת לשני */
+  /* align-items: center; למרכז את כל האלמנטים אופקית */
+  /* margin-top: 20px; רווח עליון כדי לא להדבק לחלק העליון */
+  /* white-space: nowrap; */
+
+}
+
+.title-and-button h1 {
+  margin: 0; /* נקה את המרווחים סביב ה-H1 */
+  font-size: 4rem; /* גודל כותרת מתאים */
+  color: #333; /* צבע טקסט כהה לקריאות */
+
+
+}
+
+.title-and-button .btn-home {
+  margin-top: 10px; /* רווח בין הכותרת לכפתור */
+  padding: 10px 20px; /* ריפוד סביב הכפתור */
+  font-size: 1rem; /* גודל טקסט בכפתור */
+  border: none; /* הסרת גבולות מהכפתור */
+  border-radius: 5px; /* עיגול פינות הכפתור */
+  color: rgb(0, 0, 0); 
+  cursor: pointer;
+}
+
+.title-and-button .btn-home:hover {
+  background-color: #2ae8f9; /* שינוי צבע רקע בכפתור כשעוברים מעליו */
+}
